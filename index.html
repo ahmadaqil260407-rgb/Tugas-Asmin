@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asmin Syaharuddin — Graphic Designer Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-200">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-bold tracking-tight text-xl text-slate-900">ASMIN<span class="text-amber-500">.</span></a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-slate-900 transition-colors">About</a>
+                <a href="#skills" class="hover:text-slate-900 transition-colors">Skills</a>
+                <a href="#portfolio" class="hover:text-slate-900 transition-colors">Portfolio</a>
+                <a href="#process" class="hover:text-slate-900 transition-colors">Process</a>
+                <a href="#contact" class="bg-slate-900 text-white px-5 py-2.5 rounded-full hover:bg-slate-800 transition-all text-xs tracking-wide uppercase">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200/60 text-amber-800 text-xs font-semibold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span> Available for Freelance & Project
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-slate-900 tracking-tight leading-tight">
+                    Asmin Syaharuddin
+                </h1>
+                <p class="font-serif text-2xl md:text-3xl text-slate-600 italic">
+                    Graphic Designer
+                </p>
+                <p class="text-slate-500 text-base md:text-lg max-w-xl leading-relaxed">
+                    Menerjemahkan ide kreatif menjadi visual yang estetik, komunikatif, dan berdampak tinggi. Berfokus pada fungsionalitas desain yang memikat audiens.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#portfolio" class="bg-slate-900 text-white px-7 py-3.5 rounded-xl hover:bg-slate-800 transition-all font-medium text-sm shadow-lg shadow-slate-900/10">
+                        Lihat Karya Terbaik
+                    </a>
+                    <a href="#contact" class="bg-white text-slate-700 border border-slate-200 px-7 py-3.5 rounded-xl hover:bg-slate-50 transition-all font-medium text-sm">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            <!-- Featured Work Preview Image -->
+            <div class="lg:col-span-5 relative">
+                <div class="aspect-[4/5] bg-slate-200 rounded-3xl overflow-hidden shadow-2xl group relative">
+                    <!-- Ganti placeholder url dengan link gambar karya terbaikmu -->
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Featured Work Asmin" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <p class="text-amber-400 text-xs font-bold uppercase tracking-wider mb-1">Featured Project</p>
+                            <h3 class="text-white font-bold text-xl">Visual Branding & Identity</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-24 bg-white border-y border-slate-100 px-6">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <h2 class="text-xs uppercase tracking-widest font-bold text-amber-600">About Me</h2>
+            <p class="text-2xl sm:text-3xl text-slate-900 leading-relaxed font-light">
+                "Halo, saya <span class="font-semibold text-slate-900">Asmin Syaharuddin</span>, seorang Graphic Designer yang memiliki ketertarikan dalam menciptakan karya visual yang kreatif, komunikatif, dan memiliki nilai estetika."
+            </p>
+            <div class="h-1 w-20 bg-amber-500 mx-auto rounded-full"></div>
+            <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed text-base md:text-lg">
+                Dengan pengalaman dalam berbagai proyek desain, saya telah mengerjakan berbagai kebutuhan visual mulai dari identitas brand, desain logo, poster, konten media sosial, desain promosi digital, hingga fotografi. Setiap karya yang saya buat tidak hanya mengutamakan tampilan menarik, tetapi juga mempertimbangkan tujuan komunikasi dan karakter audiens yang dituju.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills & Services Section -->
+    <section id="skills" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-amber-600">My Expertise</h2>
+                <h3 class="text-3xl font-bold text-slate-900 tracking-tight">Keahlian & Layanan Profesional</h3>
+            </div>
+
+            <!-- Expertise Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">GD</div>
+                    <h4 class="text-lg font-bold text-slate-900">Graphic Design</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Mengembangkan konsep visual menjadi desain yang menarik dan relevan, mulai dari tahap ide, eksplorasi konsep, hingga menghasilkan karya final yang siap digunakan.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">ID</div>
+                    <h4 class="text-lg font-bold text-slate-900">Brand Identity & Logo Design</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Menciptakan identitas visual sebuah brand melalui desain logo, elemen grafis, dan konsep visual yang mampu menggambarkan karakter serta nilai bisnis.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">PD</div>
+                    <h4 class="text-lg font-bold text-slate-900">Poster Design</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Membuat desain poster dengan pendekatan kreatif untuk kebutuhan publik, persuasif, dan infografis demi menyampaikan informasi secara jelas.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">SM</div>
+                    <h4 class="text-lg font-bold text-slate-900">Social Media Design</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Merancang konten visual untuk media sosial dengan memperhatikan konsistensi branding, komposisi desain, dan daya tarik audiens digital.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">PH</div>
+                    <h4 class="text-lg font-bold text-slate-900">Photography</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">Menggabungkan perspektif visual dan kreativitas melalui fotografi sebagai bagian dari proses menghasilkan karya desain yang lebih kuat.</p>
+                </div>
+            </div>
+
+            <!-- Skills & Tools Minimalist Grid -->
+            <div class="bg-slate-900 rounded-3xl p-8 md:p-12 text-white grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 space-y-3">
+                    <h4 class="text-amber-400 text-sm font-semibold tracking-wider uppercase">My Skills & Tools</h4>
+                    <p class="text-xl md:text-2xl font-bold tracking-tight">Senjata Kreatif Saya</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">Saya terbiasa menggunakan berbagai perangkat desain untuk menerjemahkan ide kreatif menjadi visual yang efektif.</p>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-4">
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Design Tool</p><p class="font-semibold text-sm">Figma</p></div>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Design Tool</p><p class="font-semibold text-sm">Canva</p></div>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Creative</p><p class="font-semibold text-sm">Poster Design</p></div>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Creative</p><p class="font-semibold text-sm">Logo & Branding</p></div>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Creative</p><p class="font-semibold text-sm">Video Editing</p></div>
+                    <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-center"><p class="text-xs text-slate-400 mb-1">Creative</p><p class="font-semibold text-sm">Social Media</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="py-24 bg-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div class="space-y-3">
+                    <h2 class="text-xs uppercase tracking-widest font-bold text-amber-600">Portfolio Showcase</h2>
+                    <h3 class="text-3xl font-bold text-slate-900 tracking-tight">Selected Works</h3>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="group space-y-4">
+                    <div class="aspect-[4/3] bg-slate-100 rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop" alt="Poster Design" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Poster Design</h4>
+                        <p class="text-slate-500 text-sm mt-1 leading-relaxed">Kumpulan karya poster yang mengangkat berbagai konsep komunikasi visual, mulai dari penyampaian informasi publik, kampanye persuasif, hingga desain berbasis data atau infografis.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group space-y-4">
+                    <div class="aspect-[4/3] bg-slate-100 rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=800&auto=format&fit=crop" alt="Social Media Feed" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Social Media Feed Design</h4>
+                        <p class="text-slate-500 text-sm mt-1 leading-relaxed">Desain konten digital yang dirancang untuk meningkatkan daya tarik visual pada platform media sosial melalui penggunaan layout, warna, dan elemen grafis yang konsisten.</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="group space-y-4">
+                    <div class="aspect-[4/3] bg-slate-100 rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1626785774625-ddc7c82a1e5c?q=80&w=800&auto=format&fit=crop" alt="Logo & Brand Identity" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Logo & Brand Identity</h4>
+                        <p class="text-slate-500 text-sm mt-1 leading-relaxed">Eksplorasi desain identitas brand melalui konsep logo yang mencerminkan karakter, nilai, dan tujuan dari sebuah brand.</p>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="group space-y-4">
+                    <div class="aspect-[4/3] bg-slate-100 rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=800&auto=format&fit=crop" alt="Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Photography</h4>
+                        <p class="text-slate-500 text-sm mt-1 leading-relaxed">Karya fotografi yang menampilkan kemampuan dalam menangkap objek, suasana, dan cerita melalui sudut pandang visual yang kreatif.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Statement Quote -->
+    <section class="py-20 bg-amber-500 text-white px-6 text-center">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <span class="text-4xl font-serif">“</span>
+            <p class="text-2xl sm:text-3xl font-serif italic max-w-3xl mx-auto leading-relaxed">
+                Saya percaya bahwa desain bukan hanya tentang membuat sesuatu terlihat menarik, tetapi bagaimana sebuah visual mampu menyampaikan pesan, membangun identitas, dan menciptakan pengalaman bagi audiens.
+            </p>
+            <span class="text-xs uppercase tracking-widest font-semibold text-amber-100 block">— Creative Statement</span>
+        </div>
+    </section>
+
+    <!-- Process Design Section -->
+    <section id="process" class="py-24 bg-slate-50 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-amber-600">Work Flow</h2>
+                <h3 class="text-3xl font-bold text-slate-900 tracking-tight">Process Design</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <!-- Step 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 relative">
+                    <div class="absolute -top-4 left-6 bg-slate-900 text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm">01</div>
+                    <h4 class="text-lg font-bold text-slate-900 mt-2 mb-1">Research</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Menganalisis kebutuhan proyek, target audiens, kompetitor, serta pesan utama yang ingin disampaikan oleh klien.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 relative">
+                    <div class="absolute -top-4 left-6 bg-slate-900 text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm">02</div>
+                    <h4 class="text-lg font-bold text-slate-900 mt-2 mb-1">Concept</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Mengembangkan mind-mapping, sketsa kasar, penentuan moodboard warna, dan eksplorasi tipografi yang sesuai.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 relative">
+                    <div class="absolute -top-4 left-6 bg-slate-900 text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm">03</div>
+                    <h4 class="text-lg font-bold text-slate-900 mt-2 mb-1">Design</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Mengeksekusi konsep digital secara presisi menggunakan software desain dengan fokus pada komposisi dan harmoni.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 relative">
+                    <div class="absolute -top-4 left-6 bg-amber-500 text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm">04</div>
+                    <h4 class="text-lg font-bold text-slate-900 mt-2 mb-1">Final Result</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Tahap penyempurnaan (finishing), uji mockup, dan penyerahan aset desain final siap pakai sesuai standar resolusi tinggi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white px-6">
+        <div class="max-w-4xl mx-auto bg-slate-950 text-white rounded-3xl p-8 md:p-16 text-center space-y-8 relative overflow-hidden">
+            <div class="absolute -right-20 -top-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -left-20 -bottom-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl"></div>
+
+            <div class="space-y-3 relative z-10">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-amber-400">Contact Section</h2>
+                <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Let's Create Something Amazing Together</h3>
+                <p class="text-slate-400 max-w-xl mx-auto text-sm md:text-base">Saya terbuka untuk bekerja sama dalam berbagai proyek kreatif seperti:</p>
+            </div>
+
+            <!-- Project Tags -->
+            <div class="flex flex-wrap justify-center gap-3 max-w-2xl mx-auto relative z-10 text-xs md:text-sm font-medium">
+                <span class="px-4 py-2 bg-white/10 rounded-full border border-white/5">Branding & Logo Design</span>
+                <span class="px-4 py-2 bg-white/10 rounded-full border border-white/5">Social Media Design</span>
+                <span class="px-4 py-2 bg-white/10 rounded-full border border-white/5">Poster & Promotional Design</span>
+                <span class="px-4 py-2 bg-white/10 rounded-full border border-white/5">Creative Visual Projects</span>
+            </div>
+
+            <!-- Contact CTA Button -->
+            <div class="pt-6 relative z-10">
+                <!-- Sesuaikan link href dengan kontak aslimu (contoh: WhatsApp / Email) -->
+                <a href="mailto:asmin.syaharuddin@example.com" class="bg-amber-500 text-slate-950 px-8 py-4 rounded-xl hover:bg-amber-400 transition-all font-bold text-sm inline-flex items-center gap-2">
+                    Kirim Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 py-12 px-6 border-t border-slate-200 text-center text-slate-500 text-sm">
+        <div class="max-w-6xl mx-auto space-y-2">
+            <p class="font-bold text-slate-900 text-base">Asmin Syaharuddin</p>
+            <p class="text-xs text-slate-400">Graphic Designer</p>
+            <p class="pt-6 text-xs">&copy; 2026 Asmin Syaharuddin. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
